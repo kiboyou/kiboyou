@@ -3,7 +3,7 @@
 <p align="right"><b>English</b> · <a href="./README.fr.md">Français</a></p>
 
 <p align="center">
-  <img src="./assets/header.svg" width="100%" alt="Kiboyou Mohamed OUATTARA · Data Science, Generative AI, Cybersecurity" />
+  <img src="./header.svg" width="100%" alt="Kiboyou Mohamed OUATTARA · Data Science, Generative AI, Cybersecurity" />
 </p>
 
 <p align="center">
