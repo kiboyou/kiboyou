@@ -7,6 +7,8 @@
 </p>
 
 <p align="center">
+  <a href="https://intevoo.app/fr/profile/kiboyou-mohamed-ouattara-6210"><img src="https://img.shields.io/badge/Intevoo_profile-0b1220?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0naHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmcnIHZpZXdCb3g9JzUwIDQwIDQ1MCA0NzAnPjxnIGZpbGw9JyNGOTlEMUYnPjxwYXRoIGQ9J00yNjMgNTUgMzU1IDE0OCAyNjMgMjQwIDE3MCAxNDhaJy8+PHBhdGggZD0nTTI2MyAzMDggMzU1IDQwMCAyNjMgNDkyIDE3MCA0MDBaJy8+PC9nPjxjaXJjbGUgY3g9JzEzOCcgY3k9JzI3NScgcj0nNzYnIGZpbGw9JyMwNjYyN0EnLz48Y2lyY2xlIGN4PSczOTInIGN5PScyNzUnIHI9JzY4JyBmaWxsPSdub25lJyBzdHJva2U9JyNGOTlEMUYnIHN0cm9rZS13aWR0aD0nMTInLz48L3N2Zz4K" />
+  </a>
   <a href="https://www.okmportfolio.dev"><img src="https://img.shields.io/badge/Portfolio-0b1220?style=for-the-badge&logo=googlechrome&logoColor=38bdf8" /></a>
   <a href="https://www.linkedin.com/in/kiboyou-mohamed-ouattara-4131bb220/"><img src="https://img.shields.io/badge/LinkedIn-0b1220?style=for-the-badge&logo=linkedin&logoColor=38bdf8" /></a>
   <a href="mailto:ouattarakiboyoumohamed@gmail.com"><img src="https://img.shields.io/badge/Email-0b1220?style=for-the-badge&logo=gmail&logoColor=38bdf8" /></a>
